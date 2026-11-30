@@ -48,4 +48,4 @@ Ecommerce-Sales-Dashboard/
 
 ## Conclusion
 
-This project brings together the dataset in `data/`, the interactive Power BI report in `Ecommerce_Sales_Analysis.pbix`, and the dashboard snapshot in `ecommerce-sales-dashboard.png` into a clean, well-documented GitHub portfolio repository ready to open, refresh, and present.
+*This project brings together the dataset in `data/`, the interactive Power BI report in `Ecommerce_Sales_Analysis.pbix`, and the dashboard snapshot in `ecommerce-sales-dashboard.png` into a clean, well-documented GitHub portfolio repository ready to open, refresh, and present.
