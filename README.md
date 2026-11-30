@@ -1,44 +1,42 @@
-# Vrinda Store Sales Performance & Customer Insights Dashboard
+# E-Commerce Sales Dashboard
 
-## Questions (KPIs)
-* Compare the sales and orders using a single chart.
-* Which month got the highest sales and orders?
-* Who purchased more - Men or Women?
-* What are different order statuses in 2022?
-* List top 10 states contributing to the sales.
-* Relation between age and gender based on number of orders.
-* Which channel is contributing maximum to the sales?
-* Highest selling category?
-* Percentage of total orders delivered.
-* Dashboard Interaction: [View Dashboard File](Vrinda_Store_Dashboard)
+This project presents an interactive e-commerce sales dashboard built in **Power BI** (`Ecommerce_Sales_Analysis.pbix`) using the dataset in `data/`, with a visual preview (`ecommerce-sales-dashboard.png`).
+
+---
+
+## Questions (KPI)
+
+Questions we ask about this data to measure performance:
+
+* How are overall sales and order volumes performing across the dataset?
+* How do sales trend over time across available dates or periods?
+* Which categories, products, or segments contribute the highest and lowest sales?
+* Where are the strongest and weakest performance areas in the data?
 
 ---
 
 ## Process
-* Conducted a programmatic unique value inspection across all columns to detect formatting inconsistencies and anomalies using [notebooks](notebooks/).
-* Checked and removed duplicate rows to maintain data integrity.
-* Standardized column data types, specifically resolving formatting issues within quantity fields (Qty) and cleaning text attributes.
-* Loaded the preprocessed source data from [data](data/) to build an interactive, card-based analytics dashboard in Power BI.
+
+1. **Data Connection**: Connected Power BI to the dataset in `data/`.
+2. **Data Preparation**: Reviewed fields and prepared the dataset for reporting in Power BI.
+3. **Dashboard Creation**: Built the report visuals and layout inside `Ecommerce_Sales_Analysis.pbix`.
+4. **Preview & Documentation**: Saved `ecommerce-sales-dashboard.png` and documented the project in `README.md`.
 
 ---
 
-## Dashboard
-![Dashboard Preview](ecommerce-sales-dashboard.png)
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](ecommerce-sales-dashboard.png)
+
+This preview (`ecommerce-sales-dashboard.png`) shows the report layout, while `Ecommerce_Sales_Analysis.pbix` holds the interactive Power BI dashboard.
 
 ---
 
-## Project Insight
-* Women customers are more likely to buy products compared to men (~65%).
-* The states of Maharashtra, Karnataka, and Uttar Pradesh are the top 3 product buyers.
-* The adult age group (30-49 yrs) is max contributing (~50%) and buys the most products.
-* The maximum number of products customer orders from Amazon, Flipkart, and Myntra channels.
-* More than 90% of the products delivered successfully.
+## Structure
 
----
-
-## Final Conclusion:
-To improve the sales of Vrinda Store, a strategic marketing plan focused on women aged 30-49 years residing in Maharashtra, Karnataka, and Uttar Pradesh should be implemented. This demographic represents a key consumer segment, as they often make significant household and lifestyle purchases. The approach should include targeted digital marketing campaigns and personalized promotions to capture their attention.
-
----
-Developed by **Faizan Muhammad** — Data Scientist  
-[GitHub Profile](https://github.com/faizanmuhammed909)
+```text
+Ecommerce-Sales-Dashboard/
+├── data/                               # Dataset folder
+├── Ecommerce_Sales_Analysis.pbix       # Power BI dashboard file
+├── ecommerce-sales-dashboard.png       # Dashboard preview image
+└── README.md                           # Project documentation
